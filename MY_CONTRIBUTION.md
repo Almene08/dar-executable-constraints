@@ -1,4 +1,4 @@
-# My contribution — Formalize or Lose It
+# Formalize or Lose It Project: My contribution 
 
 **Almene De Meran Meguimtsop | Apart Research Swarm Alignment Hackathon, November 6–8, 2026**
 
